@@ -9,7 +9,7 @@
 ## 📊 아카이브 현황
 - **총 게시글 수**: 74편
 - **네이버 블로그**: https://blog.naver.com/flionte
-- **마지막 동기화**: 2026-12-06 22:14:19 (UTC)
+- **마지막 동기화**: 2026-12-08 03:59:03 (UTC)
 
 ---
 
@@ -57,7 +57,7 @@
 | 2026. 4. 22. 23:56 | [제프 베이조스는 사실 무한 회귀자가 아닐까? - 회귀수선전을 읽다가](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2026-04-22_%EC%A0%9C%ED%94%84_%EB%B2%A0%EC%9D%B4%EC%A1%B0%EC%8A%A4%EB%8A%94_%EC%82%AC%EC%8B%A4_%EB%AC%B4%ED%95%9C_%ED%9A%8C%EA%B7%80%EC%9E%90%EA%B0%80_%EC%95%84%EB%8B%90%EA%B9%8C_-_%ED%9A%8C%EA%B7%80%EC%88%98%EC%84%A0%EC%A0%84%EC%9D%84_%EC%9D%BD%EB%8B%A4%EA%B0%80.md) | [네이버](https://blog.naver.com/flionte/224261826880) |
 | 2024. 1. 2. 16:38 | ["찰리 멍거 바이블" - 찰리 멍거 투자관의 집대성](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2024-01-02_%EC%B0%B0%EB%A6%AC_%EB%A9%8D%EA%B1%B0_%EB%B0%94%EC%9D%B4%EB%B8%94_-_%EC%B0%B0%EB%A6%AC_%EB%A9%8D%EA%B1%B0_%ED%88%AC%EC%9E%90%EA%B4%80%EC%9D%98_%EC%A7%91%EB%8C%80%EC%84%B1.md) | [네이버](https://blog.naver.com/flionte/223310234727) |
 | 2026. 9. 8. 16:03 | [스노볼: 가치투자 교단의 가장 불경한 정경](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2026-09-08_%EC%8A%A4%EB%85%B8%EB%B3%BC_%EA%B0%80%EC%B9%98%ED%88%AC%EC%9E%90_%EA%B5%90%EB%8B%A8%EC%9D%98_%EA%B0%80%EC%9E%A5_%EB%B6%88%EA%B2%BD%ED%95%9C_%EC%A0%95%EA%B2%BD.md) | [네이버](https://blog.naver.com/flionte/224404917177) |
-| 9시간 전 | [<<자본가로부터 자본주의 구하기(Saving Capitalism from the Capitalists)>> - 친시장은 왜 친기업과 다른가](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2026-12-06_%EC%9E%90%EB%B3%B8%EA%B0%80%EB%A1%9C%EB%B6%80%ED%84%B0_%EC%9E%90%EB%B3%B8%EC%A3%BC%EC%9D%98_%EA%B5%AC%ED%95%98%EA%B8%B0%28Saving_Capitalism_from_the_Capitalists%29_-_%EC%B9%9C%EC%8B%9C.md) | [네이버](https://blog.naver.com/flionte/224506419460) |
+| 2026. 12. 6. 21:41 | [<<자본가로부터 자본주의 구하기(Saving Capitalism from the Capitalists)>> - 친시장은 왜 친기업과 다른가](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2026-12-06_%EC%9E%90%EB%B3%B8%EA%B0%80%EB%A1%9C%EB%B6%80%ED%84%B0_%EC%9E%90%EB%B3%B8%EC%A3%BC%EC%9D%98_%EA%B5%AC%ED%95%98%EA%B8%B0%28Saving_Capitalism_from_the_Capitalists%29_-_%EC%B9%9C%EC%8B%9C.md) | [네이버](https://blog.naver.com/flionte/224506419460) |
 | 2024. 3. 28. 14:43 | ["이기는 정주영, 지지 않는 이병철"](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2024-03-28_%EC%9D%B4%EA%B8%B0%EB%8A%94_%EC%A0%95%EC%A3%BC%EC%98%81%2C_%EC%A7%80%EC%A7%80_%EC%95%8A%EB%8A%94_%EC%9D%B4%EB%B3%91%EC%B2%A0.md) | [네이버](https://blog.naver.com/flionte/223398155628) |
 | 2023. 11. 14. 13:00 | ["몰입", 지적 몰입의 테크닉](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2023-11-14_%EB%AA%B0%EC%9E%85%2C_%EC%A7%80%EC%A0%81_%EB%AA%B0%EC%9E%85%EC%9D%98_%ED%85%8C%ED%81%AC%EB%8B%89.md) | [네이버](https://blog.naver.com/flionte/223264311467) |
 | 2023. 12. 31. 12:32 | ["현명한 투자자", 가치투자의 고전](%EC%9D%BD%EC%9D%80%20%EA%B2%83%EB%93%A4/2023-12-31_%ED%98%84%EB%AA%85%ED%95%9C_%ED%88%AC%EC%9E%90%EC%9E%90%2C_%EA%B0%80%EC%B9%98%ED%88%AC%EC%9E%90%EC%9D%98_%EA%B3%A0%EC%A0%84.md) | [네이버](https://blog.naver.com/flionte/223308126114) |
@@ -101,6 +101,7 @@
 | 2024. 5. 28. 19:06 | [240528 스타벅스](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2024-05-28_240528_%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4.md) | [네이버](https://blog.naver.com/flionte/223461445281) |
 | 2023. 11. 16. 20:32 | [수능날의 기분](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2023-11-16_%EC%88%98%EB%8A%A5%EB%82%A0%EC%9D%98_%EA%B8%B0%EB%B6%84.md) | [네이버](https://blog.naver.com/flionte/223266813193) |
 | 2024. 11. 6. 15:53 | [일론 머스크, 트럼프 베팅도 성공하나](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2024-11-06_%EC%9D%BC%EB%A1%A0_%EB%A8%B8%EC%8A%A4%ED%81%AC%2C_%ED%8A%B8%EB%9F%BC%ED%94%84_%EB%B2%A0%ED%8C%85%EB%8F%84_%EC%84%B1%EA%B3%B5%ED%95%98%EB%82%98.md) | [네이버](https://blog.naver.com/flionte/223649464663) |
+| 2026. 12. 7. 1:12 | [워런 버핏을 추모하며](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-12-07_%EC%9B%8C%EB%9F%B0_%EB%B2%84%ED%95%8F%EC%9D%84_%EC%B6%94%EB%AA%A8%ED%95%98%EB%A9%B0.md) | [네이버](https://blog.naver.com/flionte/224506605250) |
 | 2025. 1. 19. 14:04 | [칭다오 공항 VIP CLUB 2 라운지 주의사항](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2025-01-19_%EC%B9%AD%EB%8B%A4%EC%98%A4_%EA%B3%B5%ED%95%AD_VIP_CLUB_2_%EB%9D%BC%EC%9A%B4%EC%A7%80_%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD.md) | [네이버](https://blog.naver.com/flionte/223730561388) |
 | 2023. 11. 12. 16:03 | [로니 콜먼의 근성장](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2023-11-12_%EB%A1%9C%EB%8B%88_%EC%BD%9C%EB%A8%BC%EC%9D%98_%EA%B7%BC%EC%84%B1%EC%9E%A5.md) | [네이버](https://blog.naver.com/flionte/223262613198) |
 | 2026. 2. 14. 21:09 | [방콕 여행기 2026, 0장](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-02-14_%EB%B0%A9%EC%BD%95_%EC%97%AC%ED%96%89%EA%B8%B0_2026%2C_0%EC%9E%A5.md) | [네이버](https://blog.naver.com/flionte/224184032455) |
@@ -111,6 +112,5 @@
 | 2026. 8. 27. 0:13 | [AI 사용으로 인한 사고력 감퇴 논쟁, 짧은 생각](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-08-27_AI_%EC%82%AC%EC%9A%A9%EC%9C%BC%EB%A1%9C_%EC%9D%B8%ED%95%9C_%EC%82%AC%EA%B3%A0%EB%A0%A5_%EA%B0%90%ED%87%B4_%EB%85%BC%EC%9F%81%2C_%EC%A7%A7%EC%9D%80_%EC%83%9D%EA%B0%81.md) | [네이버](https://blog.naver.com/flionte/224391421204) |
 | 2025. 11. 5. 0:06 | [차트 분석과 가치투자, 시장효율성에 관한 기묘한 대화](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2025-11-05_%EC%B0%A8%ED%8A%B8_%EB%B6%84%EC%84%9D%EA%B3%BC_%EA%B0%80%EC%B9%98%ED%88%AC%EC%9E%90%2C_%EC%8B%9C%EC%9E%A5%ED%9A%A8%EC%9C%A8%EC%84%B1%EC%97%90_%EA%B4%80%ED%95%9C_%EA%B8%B0%EB%AC%98%ED%95%9C_%EB%8C%80%ED%99%94.md) | [네이버](https://blog.naver.com/flionte/224064932626) |
 | 2024. 12. 31. 19:05 | [무안공항으로 떠났던 여행, 잘못된 소문들](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2024-12-31_%EB%AC%B4%EC%95%88%EA%B3%B5%ED%95%AD%EC%9C%BC%EB%A1%9C_%EB%96%A0%EB%82%AC%EB%8D%98_%EC%97%AC%ED%96%89%2C_%EC%9E%98%EB%AA%BB%EB%90%9C_%EC%86%8C%EB%AC%B8%EB%93%A4.md) | [네이버](https://blog.naver.com/flionte/223710803260) |
-| 6시간 전 | [워런 버핏을 추모하며](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-12-06_%EC%9B%8C%EB%9F%B0_%EB%B2%84%ED%95%8F%EC%9D%84_%EC%B6%94%EB%AA%A8%ED%95%98%EB%A9%B0.md) | [네이버](https://blog.naver.com/flionte/224506605250) |
 | 2023. 11. 27. 22:04 | [주식 투자를 위한 달리기](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2023-11-27_%EC%A3%BC%EC%8B%9D_%ED%88%AC%EC%9E%90%EB%A5%BC_%EC%9C%84%ED%95%9C_%EB%8B%AC%EB%A6%AC%EA%B8%B0.md) | [네이버](https://blog.naver.com/flionte/223276439034) |
 

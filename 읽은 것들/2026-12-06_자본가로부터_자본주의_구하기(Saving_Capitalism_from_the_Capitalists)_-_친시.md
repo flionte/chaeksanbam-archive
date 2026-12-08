@@ -1,6 +1,6 @@
 ---
 title: "<<자본가로부터 자본주의 구하기(Saving Capitalism from the Capitalists)>> - 친시장은 왜 친기업과 다른가"
-date: "9시간 전"
+date: "2026. 12. 6. 21:41"
 category: "읽은 것들"
 logNo: "224506419460"
 original_url: "https://blog.naver.com/flionte/224506419460"
