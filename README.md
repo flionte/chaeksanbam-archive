@@ -7,9 +7,9 @@
 ---
 
 ## 📊 아카이브 현황
-- **총 게시글 수**: 74편
+- **총 게시글 수**: 75편
 - **네이버 블로그**: https://blog.naver.com/flionte
-- **마지막 동기화**: 2026-12-08 03:59:03 (UTC)
+- **마지막 동기화**: 2026-12-17 19:30:32 (UTC)
 
 ---
 
@@ -92,7 +92,7 @@
 | 2025. 10. 19. 14:27 | ["주가가 떨어져야 이득이다" - 버핏와 멍거의 논지](%ED%88%AC%EC%9E%90%20%EA%B3%B5%EB%B6%80/2025-10-19_%EC%A3%BC%EA%B0%80%EA%B0%80_%EB%96%A8%EC%96%B4%EC%A0%B8%EC%95%BC_%EC%9D%B4%EB%93%9D%EC%9D%B4%EB%8B%A4_-_%EB%B2%84%ED%95%8F%EC%99%80_%EB%A9%8D%EA%B1%B0%EC%9D%98_%EB%85%BC%EC%A7%80.md) | [네이버](https://blog.naver.com/flionte/224046316948) |
 | 2024. 1. 12. 11:36 | [신용 판매 취급액: 시장 점유율 측정 기준](%ED%88%AC%EC%9E%90%20%EA%B3%B5%EB%B6%80/2024-01-12_%EC%8B%A0%EC%9A%A9_%ED%8C%90%EB%A7%A4_%EC%B7%A8%EA%B8%89%EC%95%A1_%EC%8B%9C%EC%9E%A5_%EC%A0%90%EC%9C%A0%EC%9C%A8_%EC%B8%A1%EC%A0%95_%EA%B8%B0%EC%A4%80.md) | [네이버](https://blog.naver.com/flionte/223320172945) |
 
-### 📁 일상 이야기 (17편)
+### 📁 일상 이야기 (18편)
 
 | 작성일 | 제목 | 원문 링크 |
 | :--- | :--- | :--- |
@@ -111,6 +111,7 @@
 | 2026. 2. 14. 19:41 | [영화, <게이샤의 추억>](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-02-14_%EC%98%81%ED%99%94%2C_%EA%B2%8C%EC%9D%B4%EC%83%A4%EC%9D%98_%EC%B6%94%EC%96%B5.md) | [네이버](https://blog.naver.com/flionte/224183972237) |
 | 2026. 8. 27. 0:13 | [AI 사용으로 인한 사고력 감퇴 논쟁, 짧은 생각](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-08-27_AI_%EC%82%AC%EC%9A%A9%EC%9C%BC%EB%A1%9C_%EC%9D%B8%ED%95%9C_%EC%82%AC%EA%B3%A0%EB%A0%A5_%EA%B0%90%ED%87%B4_%EB%85%BC%EC%9F%81%2C_%EC%A7%A7%EC%9D%80_%EC%83%9D%EA%B0%81.md) | [네이버](https://blog.naver.com/flionte/224391421204) |
 | 2025. 11. 5. 0:06 | [차트 분석과 가치투자, 시장효율성에 관한 기묘한 대화](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2025-11-05_%EC%B0%A8%ED%8A%B8_%EB%B6%84%EC%84%9D%EA%B3%BC_%EA%B0%80%EC%B9%98%ED%88%AC%EC%9E%90%2C_%EC%8B%9C%EC%9E%A5%ED%9A%A8%EC%9C%A8%EC%84%B1%EC%97%90_%EA%B4%80%ED%95%9C_%EA%B8%B0%EB%AC%98%ED%95%9C_%EB%8C%80%ED%99%94.md) | [네이버](https://blog.naver.com/flionte/224064932626) |
+| 8시간 전 | ["재무쟁이" 담론에 대한 생각](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2026-12-17_%EC%9E%AC%EB%AC%B4%EC%9F%81%EC%9D%B4_%EB%8B%B4%EB%A1%A0%EC%97%90_%EB%8C%80%ED%95%9C_%EC%83%9D%EA%B0%81.md) | [네이버](https://blog.naver.com/flionte/224520696406) |
 | 2024. 12. 31. 19:05 | [무안공항으로 떠났던 여행, 잘못된 소문들](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2024-12-31_%EB%AC%B4%EC%95%88%EA%B3%B5%ED%95%AD%EC%9C%BC%EB%A1%9C_%EB%96%A0%EB%82%AC%EB%8D%98_%EC%97%AC%ED%96%89%2C_%EC%9E%98%EB%AA%BB%EB%90%9C_%EC%86%8C%EB%AC%B8%EB%93%A4.md) | [네이버](https://blog.naver.com/flionte/223710803260) |
 | 2023. 11. 27. 22:04 | [주식 투자를 위한 달리기](%EC%9D%BC%EC%83%81%20%EC%9D%B4%EC%95%BC%EA%B8%B0/2023-11-27_%EC%A3%BC%EC%8B%9D_%ED%88%AC%EC%9E%90%EB%A5%BC_%EC%9C%84%ED%95%9C_%EB%8B%AC%EB%A6%AC%EA%B8%B0.md) | [네이버](https://blog.naver.com/flionte/223276439034) |
 
